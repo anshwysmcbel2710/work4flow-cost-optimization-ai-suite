@@ -1,6 +1,6 @@
 # 🏷️ Project Title
 
-Work4Flow – Cost Optimization AI Suite (High-Fidelity HTML/CSS Presentation Interface)
+BITS & BRAINS AI – Cost Optimization AI Suite (High-Fidelity HTML/CSS Presentation Interface)
 
 ---
 
